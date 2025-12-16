@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Memoria de Peixes</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="app">
+    <!-- Menú inicial -->
+    <div id="menu">
+      <div class="panel">
+        <h1>Memoria de Peixes</h1>
+        <p>Recorda a combinación de 4 peixes e repítea antes de que se acabe o tempo.</p>
+        <button id="startBtn">Start</button>
+      </div>
+    </div>
+
+    <!-- HUD -->
+    <div id="hud">
+      <span>Puntos: <span id="score">0</span></span>
+      <span>Tempo: <span id="timeLeft">0</span>s</span>
+      <span>Modo: <span id="statusText">esperando...</span></span>
+    </div>
+
+    <!-- Zona combinación -->
+    <div id="sequenceArea">
+      <h2>Combinación</h2>
+      <div class="panel">
+        <div id="sequenceSlots" class="slot-row"></div>
+        <p id="infoText">Preme Start para comezar.</p>
+      </div>
+    </div>
+
+    <!-- Zona entrada jugador -->
+    <div id="inputArea">
+      <h2>Escolle os 4 peixes</h2>
+      <div class="panel">
+        <div id="fishButtons" class="fish-row"></div>
+        <div id="inputSlots" class="slot-row"></div>
+        <div style="margin-top:0.4rem; display:flex; gap:0.5rem;">
+          <button id="confirmBtn" disabled>Confirmar</button>
+          <button id="clearBtn" disabled>Limpar</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Panel fin -->
+    <div id="endPanel" class="overlay hidden">
+      <div class="panel">
+        <h2 id="endTitle">Has perdido</h2>
+        <p id="endMessage"></p>
+        <button id="retryBtn">Volver a intentar</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
